@@ -306,8 +306,13 @@ def tiene_pagina(producto):
 
 
 def enlace_tarjeta(producto):
-    """Las lecturas genéricas no tienen ficha propia: llevan a la página de tiradas."""
-    return url_producto(producto) if tiene_pagina(producto) else '/categoria/tiradas/'
+    """Las tarjetas sin ficha propia llevan a su vista filtrada de la portada,
+    salvo las lecturas genéricas, que llevan a la página de tiradas."""
+    if tiene_pagina(producto):
+        return url_producto(producto)
+    if 'servicio=tiradas' in producto['detailUrl']:
+        return '/categoria/tiradas/'
+    return '/' + producto['detailUrl']
 
 
 def padre(producto):

@@ -66,6 +66,8 @@ Tarifa de tiradas desde el 2 de noviembre de 2026, según el número de cartas: 
 
 El 23 de noviembre de 2026 se incorporaron tres referencias: el Pack de velas · Edición navideña, con dos velas redondas de naranja y canela y de pino por 24,95 €, dentro de Velas y de la colección Navidad; la Tirada de Ocultismo; y una nueva Tirada de Oráculo. La Tirada de Oráculo muestra siete cartas y aplica la tarifa de más de cuatro cartas, desde 12 €. La Tirada de Ocultismo, de ocho cartas, tiene un precio especial de 10 € fijado por el cliente. Las dos se integran en la colección Oráculo, de modo que “Lectura de Oráculo” reúne seis tiradas.
 
+El 30 de noviembre de 2026 se añadió el trabajo “Limpieza energética”, justo después de Abre Caminos. Funciona como “Lectura de Tarot”: su tarjeta no tiene ficha propia y abre la vista `?servicio=trabajos&coleccion=limpieza-energetica`, que muestra tres subtrabajos con `collectionOnly: true` y colección “Limpieza energética”: Limpieza energética personal, Limpieza de huevo y Limpieza energética de casa. Ninguno tiene precio todavía (“Consultar precio”). Las cuatro imágenes de `productos/trabajo-de-brujera/limpieza-energetica/` son provisionales, generadas con el nombre del trabajo, hasta recibir las definitivas del cliente. Como comparte nombre de colección con el Kit de limpieza energética, esa vista también filtra el catálogo superior a ese kit.
+
 ## Funcionalidad terminada
 
 - Navegación principal y navegación adaptable a móvil.

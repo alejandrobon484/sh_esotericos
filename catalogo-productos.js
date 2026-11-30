@@ -798,6 +798,102 @@ window.CATALOGO_PRODUCTOS = [
     "detailUrl": "producto/trabajo-abre-caminos/"
   },
   {
+    "id": "trabajo-limpieza-energetica",
+    "name": "Limpieza energética",
+    "category": "trabajos",
+    "categoryLabel": "Trabajo de brujería",
+    "state": "Consulta previa necesaria",
+    "format": "Trabajo preparado bajo consulta",
+    "collection": "Trabajos personalizados",
+    "summary": "Limpiezas energéticas personales, de huevo y de casa, realizadas por Manu bajo consulta previa.",
+    "description": "Limpiezas energéticas para liberar cargas negativas y renovar la energía de las personas y los espacios. Elige el tipo de limpieza que necesitas: personal, de huevo o de casa. Contacta con Manu para valorar tu situación, disponibilidad y condiciones.",
+    "images": [
+      [
+        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-energetica-portada.webp",
+        "Imagen provisional de Limpieza energética",
+        "Imagen provisional"
+      ]
+    ],
+    "detailUrl": "index.html?servicio=trabajos&coleccion=limpieza-energetica#service-catalog"
+  },
+  {
+    "id": "limpieza-energetica-personal",
+    "name": "Limpieza energética personal",
+    "category": "trabajos",
+    "categoryLabel": "Trabajo de brujería",
+    "state": "Consulta previa necesaria",
+    "format": "Trabajo preparado bajo consulta",
+    "collection": "Limpieza energética",
+    "collectionOnly": true,
+    "summary": "Limpieza energética para personas: libera cargas negativas y renueva tu energía.",
+    "description": "Limpieza energética para personas, pensada para liberar cargas negativas, bloqueos y malas energías acumuladas, y recuperar el equilibrio y la vitalidad.\n\nManu valora contigo tu situación antes de realizarla. Contacta para conocer disponibilidad y condiciones.",
+    "points": [
+      "Limpieza energética para una persona.",
+      "Ayuda a liberar cargas y bloqueos acumulados.",
+      "Se realiza tras una consulta previa con Manu."
+    ],
+    "images": [
+      [
+        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-energetica-personal.webp",
+        "Imagen provisional de Limpieza energética personal",
+        "Imagen provisional"
+      ]
+    ],
+    "detailUrl": "producto/limpieza-energetica-personal/"
+  },
+  {
+    "id": "limpieza-huevo",
+    "name": "Limpieza de huevo",
+    "category": "trabajos",
+    "categoryLabel": "Trabajo de brujería",
+    "state": "Consulta previa necesaria",
+    "format": "Trabajo preparado bajo consulta",
+    "collection": "Limpieza energética",
+    "collectionOnly": true,
+    "summary": "Limpia tradicional con huevo para absorber las energías negativas y diagnosticar el estado energético.",
+    "description": "La limpia de huevo es una práctica tradicional en la que el huevo se pasa por el cuerpo para absorber las energías negativas, la envidia y el mal de ojo. Después se interpreta lo que muestra el huevo para conocer el estado energético de la persona.\n\nManu valora contigo tu situación antes de realizarla. Contacta para conocer disponibilidad y condiciones.",
+    "points": [
+      "Limpia tradicional con huevo.",
+      "Ayuda a absorber energías negativas, envidias y mal de ojo.",
+      "Incluye la interpretación del huevo.",
+      "Se realiza tras una consulta previa con Manu."
+    ],
+    "images": [
+      [
+        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-huevo.webp",
+        "Imagen provisional de Limpieza de huevo",
+        "Imagen provisional"
+      ]
+    ],
+    "detailUrl": "producto/limpieza-huevo/"
+  },
+  {
+    "id": "limpieza-energetica-casa",
+    "name": "Limpieza energética de casa",
+    "category": "trabajos",
+    "categoryLabel": "Trabajo de brujería",
+    "state": "Consulta previa necesaria",
+    "format": "Trabajo preparado bajo consulta",
+    "collection": "Limpieza energética",
+    "collectionOnly": true,
+    "summary": "Limpieza energética de viviendas, locales y espacios para renovar su energía.",
+    "description": "Limpieza energética para viviendas, locales y otros espacios, pensada para liberar las energías estancadas o negativas, cerrar etapas y devolver la armonía al lugar.\n\nIdeal al mudarte, después de una época difícil o cuando sientes el ambiente cargado. Contacta con Manu para valorar el espacio, la disponibilidad y las condiciones.",
+    "points": [
+      "Limpieza energética de viviendas, locales y espacios.",
+      "Ayuda a renovar la energía del lugar.",
+      "Indicada en mudanzas o tras épocas difíciles.",
+      "Se realiza tras una consulta previa con Manu."
+    ],
+    "images": [
+      [
+        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-energetica-casa.webp",
+        "Imagen provisional de Limpieza energética de casa",
+        "Imagen provisional"
+      ]
+    ],
+    "detailUrl": "producto/limpieza-energetica-casa/"
+  },
+  {
     "id": "velas-aromaterapia-vaso",
     "name": "Velas de aromaterapia en vaso",
     "category": "velas",
