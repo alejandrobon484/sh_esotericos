@@ -804,14 +804,15 @@ window.CATALOGO_PRODUCTOS = [
     "categoryLabel": "Trabajo de brujería",
     "state": "Consulta previa necesaria",
     "format": "Trabajo preparado bajo consulta",
+    "price": "Desde 15 €",
     "collection": "Trabajos personalizados",
-    "summary": "Limpiezas energéticas personales, de huevo y de casa, realizadas por Manu bajo consulta previa.",
-    "description": "Limpiezas energéticas para liberar cargas negativas y renovar la energía de las personas y los espacios. Elige el tipo de limpieza que necesitas: personal, de huevo o de casa. Contacta con Manu para valorar tu situación, disponibilidad y condiciones.",
+    "summary": "Limpiezas energéticas personales, de huevo y de casa, y asesoramiento para hacer tus propias limpiezas.",
+    "description": "Limpiezas energéticas para liberar cargas negativas y renovar la energía de las personas y los espacios. Elige la que necesitas: limpieza energética personal, limpieza de huevo, limpieza energética de casa o un asesoramiento para aprender a hacer tus propias limpiezas. Contacta con Manu para valorar tu situación, disponibilidad y condiciones.",
     "images": [
       [
-        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-energetica-portada.webp",
-        "Imagen provisional de Limpieza energética",
-        "Imagen provisional"
+        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-energetica-portada-01.webp",
+        "Cuenco con vela encendida, cristales de amatista, salvia y flores violetas para una limpieza energética",
+        "Imagen de presentación"
       ]
     ],
     "detailUrl": "index.html?servicio=trabajos&coleccion=limpieza-energetica#service-catalog"
@@ -823,6 +824,7 @@ window.CATALOGO_PRODUCTOS = [
     "categoryLabel": "Trabajo de brujería",
     "state": "Consulta previa necesaria",
     "format": "Trabajo preparado bajo consulta",
+    "price": "Desde 60 €",
     "collection": "Limpieza energética",
     "collectionOnly": true,
     "summary": "Limpieza energética para personas: libera cargas negativas y renueva tu energía.",
@@ -834,9 +836,9 @@ window.CATALOGO_PRODUCTOS = [
     ],
     "images": [
       [
-        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-energetica-personal.webp",
-        "Imagen provisional de Limpieza energética personal",
-        "Imagen provisional"
+        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-energetica-personal-01.webp",
+        "Figura luminosa en meditación rodeada de energía violeta, velas, sal y cristales",
+        "Imagen de presentación"
       ]
     ],
     "detailUrl": "producto/limpieza-energetica-personal/"
@@ -848,6 +850,7 @@ window.CATALOGO_PRODUCTOS = [
     "categoryLabel": "Trabajo de brujería",
     "state": "Consulta previa necesaria",
     "format": "Trabajo preparado bajo consulta",
+    "price": "30 €",
     "collection": "Limpieza energética",
     "collectionOnly": true,
     "summary": "Limpia tradicional con huevo para absorber las energías negativas y diagnosticar el estado energético.",
@@ -856,13 +859,14 @@ window.CATALOGO_PRODUCTOS = [
       "Limpia tradicional con huevo.",
       "Ayuda a absorber energías negativas, envidias y mal de ojo.",
       "Incluye la interpretación del huevo.",
+      "Duración: 30 minutos.",
       "Se realiza tras una consulta previa con Manu."
     ],
     "images": [
       [
-        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-huevo.webp",
-        "Imagen provisional de Limpieza de huevo",
-        "Imagen provisional"
+        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-huevo-01.webp",
+        "Huevo en un cuenco de agua con flores violetas, velas y cristales para una limpieza de huevo",
+        "Imagen de presentación"
       ]
     ],
     "detailUrl": "producto/limpieza-huevo/"
@@ -874,6 +878,7 @@ window.CATALOGO_PRODUCTOS = [
     "categoryLabel": "Trabajo de brujería",
     "state": "Consulta previa necesaria",
     "format": "Trabajo preparado bajo consulta",
+    "price": "Desde 90 €",
     "collection": "Limpieza energética",
     "collectionOnly": true,
     "summary": "Limpieza energética de viviendas, locales y espacios para renovar su energía.",
@@ -886,12 +891,39 @@ window.CATALOGO_PRODUCTOS = [
     ],
     "images": [
       [
-        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-energetica-casa.webp",
-        "Imagen provisional de Limpieza energética de casa",
-        "Imagen provisional"
+        "productos/trabajo-de-brujera/limpieza-energetica/limpieza-energetica-casa-01.webp",
+        "Casa luminosa de cristal violeta rodeada de velas, sal, salvia y amatistas",
+        "Imagen de presentación"
       ]
     ],
     "detailUrl": "producto/limpieza-energetica-casa/"
+  },
+  {
+    "id": "asesoramiento-limpieza-energetica",
+    "name": "Asesoramiento de limpieza energética",
+    "category": "trabajos",
+    "categoryLabel": "Trabajo de brujería",
+    "collection": "Limpieza energética",
+    "collectionOnly": true,
+    "state": "Consulta previa necesaria",
+    "format": "Asesoramiento de 30 minutos",
+    "price": "Desde 15 €",
+    "summary": "Sesión de 30 minutos en la que Manu te enseña a realizar tus propias limpiezas energéticas.",
+    "description": "Un asesoramiento personalizado de unos 30 minutos en el que Manu te guía para que puedas realizar tus propias limpiezas energéticas: qué elementos utilizar, cómo preparar el espacio y qué pasos seguir según lo que necesites limpiar.\n\nIdeal si quieres aprender a cuidar tu energía y la de tu hogar por tu cuenta. Contacta con Manu para conocer disponibilidad y condiciones.",
+    "points": [
+      "Asesoramiento personalizado sobre limpiezas energéticas.",
+      "Aprende qué elementos usar y cómo preparar el espacio.",
+      "Pasos adaptados a lo que necesitas limpiar.",
+      "Duración: 30 minutos."
+    ],
+    "images": [
+      [
+        "productos/trabajo-de-brujera/limpieza-energetica/asesoramiento-limpieza-energetica-01.webp",
+        "Libro abierto con símbolos de conversación y loto, velas, cristales y flores violetas",
+        "Imagen de presentación"
+      ]
+    ],
+    "detailUrl": "producto/asesoramiento-limpieza-energetica/"
   },
   {
     "id": "velas-aromaterapia-vaso",
