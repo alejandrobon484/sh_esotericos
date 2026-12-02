@@ -827,12 +827,14 @@ window.CATALOGO_PRODUCTOS = [
     "price": "Desde 60 €",
     "collection": "Limpieza energética",
     "collectionOnly": true,
-    "summary": "Limpieza energética para personas: libera cargas negativas y renueva tu energía.",
-    "description": "Limpieza energética para personas, pensada para liberar cargas negativas, bloqueos y malas energías acumuladas, y recuperar el equilibrio y la vitalidad.\n\nManu valora contigo tu situación antes de realizarla. Contacta para conocer disponibilidad y condiciones.",
+    "summary": "Limpieza personal con huevo, atomizador ritualizado, baño de limpieza y seguimiento personalizado.",
+    "description": "La limpieza personal se realiza mediante una limpieza con huevo y una preparación energética posterior.\n\nLa persona podrá elegir entre que yo prepare y realice el proceso, o recibir las indicaciones y los productos necesarios para hacerlo por su cuenta.",
+    "pointsTitle": "El proceso incluye",
     "points": [
-      "Limpieza energética para una persona.",
-      "Ayuda a liberar cargas y bloqueos acumulados.",
-      "Se realiza tras una consulta previa con Manu."
+      "Limpieza con huevo: se realizará siguiendo las indicaciones que le facilitaré.",
+      "Atomizador ritualizado: prepararé y ritualizaré un producto específico para que la persona pueda aplicárselo.",
+      "Baño de limpieza: lo elaboraré y explicaré cómo realizarlo. Deberá hacerse por la noche, siguiendo las instrucciones.",
+      "Seguimiento personalizado: después del proceso, la persona deberá contarme cómo se encuentra y cómo evoluciona, para valorar si necesita más asesoramiento o algún otro trabajo."
     ],
     "images": [
       [
@@ -853,14 +855,15 @@ window.CATALOGO_PRODUCTOS = [
     "price": "30 €",
     "collection": "Limpieza energética",
     "collectionOnly": true,
-    "summary": "Limpia tradicional con huevo para absorber las energías negativas y diagnosticar el estado energético.",
-    "description": "La limpia de huevo es una práctica tradicional en la que el huevo se pasa por el cuerpo para absorber las energías negativas, la envidia y el mal de ojo. Después se interpreta lo que muestra el huevo para conocer el estado energético de la persona.\n\nManu valora contigo tu situación antes de realizarla. Contacta para conocer disponibilidad y condiciones.",
+    "summary": "Limpia tradicional con huevo, con lectura del huevo y seguimiento personalizado durante una semana o un mes.",
+    "description": "Limpia tradicional con huevo para absorber las energías negativas, con interpretación del huevo y seguimiento personalizado.\n\nHay dos modalidades. Una semana: seguimiento de la limpieza durante siete días. Un mes: cuatro limpiezas, una por semana, para quienes prefieran realizar el proceso de manera más espaciada.\n\nEl precio del servicio no corresponde únicamente a la limpieza con huevo, sino también al tiempo dedicado, la interpretación y el seguimiento personalizado.",
+    "pointsTitle": "Cómo se realiza",
     "points": [
-      "Limpia tradicional con huevo.",
-      "Ayuda a absorber energías negativas, envidias y mal de ojo.",
-      "Incluye la interpretación del huevo.",
-      "Duración: 30 minutos.",
-      "Se realiza tras una consulta previa con Manu."
+      "La persona deberá ducharse previamente.",
+      "Se pasará el huevo por el cuerpo siguiendo las instrucciones que le facilitaré.",
+      "Después, deberá colocar el huevo en un vaso.",
+      "Transcurridas 18 horas desde la limpieza, deberá enviarme una fotografía para que pueda interpretarlo.",
+      "A través de la lectura del huevo, le explicaré lo que interpreto y le ofreceré mi valoración."
     ],
     "images": [
       [
@@ -881,13 +884,12 @@ window.CATALOGO_PRODUCTOS = [
     "price": "Desde 90 €",
     "collection": "Limpieza energética",
     "collectionOnly": true,
-    "summary": "Limpieza energética de viviendas, locales y espacios para renovar su energía.",
-    "description": "Limpieza energética para viviendas, locales y otros espacios, pensada para liberar las energías estancadas o negativas, cerrar etapas y devolver la armonía al lugar.\n\nIdeal al mudarte, después de una época difícil o cuando sientes el ambiente cargado. Contacta con Manu para valorar el espacio, la disponibilidad y las condiciones.",
+    "summary": "Limpieza energética de viviendas con estudio previo del caso: Manu te guía para hacerla tú o se desplaza a realizarla.",
+    "description": "La limpieza energética de una vivienda comienza con un asesoramiento personalizado. Para ello, la persona deberá facilitarme un plano de la casa y explicarme qué está sucediendo en ella: qué sensaciones tiene, qué situaciones está viviendo y por qué siente que necesita una limpieza energética.\n\nUna vez estudiado el caso, valoraremos qué tipo de limpieza puede realizarse y la persona podrá elegir entre dos opciones.\n\nDurante una limpieza pueden producirse movimientos de objetos o alteraciones en el entorno. Por eso, es importante mantener la tranquilidad y no dejarse llevar por el miedo.",
+    "pointsTitle": "Dos opciones",
     "points": [
-      "Limpieza energética de viviendas, locales y espacios.",
-      "Ayuda a renovar la energía del lugar.",
-      "Indicada en mudanzas o tras épocas difíciles.",
-      "Se realiza tras una consulta previa con Manu."
+      "Realizar la limpieza por su cuenta: le explicaré cómo hacerla, qué necesita y qué pasos debe seguir.",
+      "Encargarme personalmente de la limpieza: me desplazaré hasta la vivienda para realizar el trabajo. Durante el proceso, será necesario que la persona esté sola o acompañada únicamente por alguien preparado para mantener la calma y colaborar si hiciera falta."
     ],
     "images": [
       [
@@ -908,13 +910,16 @@ window.CATALOGO_PRODUCTOS = [
     "state": "Consulta previa necesaria",
     "format": "Asesoramiento de 30 minutos",
     "price": "Desde 15 €",
-    "summary": "Sesión de 30 minutos en la que Manu te enseña a realizar tus propias limpiezas energéticas.",
-    "description": "Un asesoramiento personalizado de unos 30 minutos en el que Manu te guía para que puedas realizar tus propias limpiezas energéticas: qué elementos utilizar, cómo preparar el espacio y qué pasos seguir según lo que necesites limpiar.\n\nIdeal si quieres aprender a cuidar tu energía y la de tu hogar por tu cuenta. Contacta con Manu para conocer disponibilidad y condiciones.",
+    "summary": "Asesoramiento para aprender a hacer tus propias limpiezas energéticas: materiales, preparación y pasos.",
+    "description": "Este servicio está dirigido a personas que desean realizar sus propias limpiezas, pero necesitan orientación para saber cómo hacerlo correctamente.\n\nLa finalidad es que cada persona pueda aprender a realizar su propia limpieza con mis indicaciones y acompañamiento.",
+    "pointsTitle": "En el asesoramiento explicaré",
     "points": [
-      "Asesoramiento personalizado sobre limpiezas energéticas.",
-      "Aprende qué elementos usar y cómo preparar el espacio.",
-      "Pasos adaptados a lo que necesitas limpiar.",
-      "Duración: 30 minutos."
+      "Qué tipo de limpieza pueden realizar.",
+      "Qué materiales y productos necesitan.",
+      "Dónde pueden conseguirlos.",
+      "Cómo preparar los productos.",
+      "Qué pasos deben seguir durante el proceso.",
+      "Cómo realizar la limpieza de principio a fin."
     ],
     "images": [
       [
